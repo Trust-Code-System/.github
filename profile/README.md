@@ -51,7 +51,7 @@ estimated activity.
 | **Product craft** | Fintech and education workflows that reduced manual work by about 25-30%, plus an automotive platform that reduced manual WhatsApp enquiries by at least 55% |
 | **Cloud scale** | A seven-service AWS CDK stack supporting 49 third-party integrations, plus serverless event pipelines and cost-aware AI scheduling |
 | **Security by default** | ISC2-certified security leadership, a 25+ query KQL playbook, Sentinel and Defender investigations, Splunk monitoring, and MITRE ATT&CK reporting |
-| **Delivery discipline** | 15+ live team products, a 500+ member product community, weekly staging delivery, and production IT operations experience |
+| **Delivery discipline** | Live team products, a 500+ member product community, weekly staging delivery, and production IT operations experience |
 
 ## What we build
 
@@ -77,7 +77,7 @@ See the complete [capability guide](https://github.com/Trust-Code-System/.github
 
 ## Production proof
 
-Our team has shipped **15+ live products** across fintech, education,
+Our team has shipped **live products** across fintech, education,
 e-commerce, HR technology, AI, cloud infrastructure, Web3, and energy.
 
 | Project | Outcome | Stack |

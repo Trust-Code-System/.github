@@ -1,7 +1,7 @@
 # TrustCode System portfolio
 
 The projects below are documented public examples of TrustCode team delivery.
-The wider team portfolio includes more than 15 live products.
+The wider team portfolio includes other live products.
 
 ## Live products
 
